@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+
+}
+
+
+a{
+    display: inline-block;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0.88px;
+    text-align: center;
+    color: #17233D;
+    margin: 47px 32px 0 42px;
+    cursor: pointer;
+    
+   
+}
+
+.top-button{
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    border: transparent;
+    color: #FFFFFF;
+    background-color: #6FBF44;
+    width: 124px;
+    height: 51px;
+    cursor: pointer;
+    
+}
+
+section{
+    max-width: 500px;
+    
+
+}
+
+div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 100px;
+}
+
+
+
+h1{
+    font-size: 62px;
+    line-height: 82px;
+    letter-spacing: 0.6px;
+    color: #161A49;
+    height: 164px;
+    width: 582px;
+    
+
+}
+
+p{
+    font-size: 18px;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    color: #4B505A;
+    height: 99px;
+    width: 493px;
+    margin: 45px 0 45px 0;
+    
+}
+
+img{
+    height: 500px;
+    width: 595.18px;
+    display: inline-block;
+    
+    
+
+}
+
+.bottom-button{
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 1px;
+    color: #6FBF44;
+    border: none;
+    background: transparent;
+    height: 27px;
+    width: 125px;
+    margin-bottom: 114px;
+    cursor: pointer;
+    
+
+}
+@media screen and (max-width: 900px){
+    a{
+        display: none;
+    }
+
+    .bottom-button{
+        height: 27px;
+        width: 112px;
+        font-size: 18px;
+        line-height: 100%;
+        letter-spacing: 1px;
+
+        }
+
+
+
+    h1{
+        height: 60px;
+        width: 278px;
+        font-size: 30px;
+        line-height: 30px;
+        letter-spacing: 0.6px;
+        text-align: center;
+
+    }
+
+    p{
+        height: 165px;
+        width: 304px;
+        font-size: 18px;
+        line-height: 33px;
+        letter-spacing: 0.5px;
+        text-align: center;
+
+    }
+
+    img{
+        width: 100vw;
+        height: 50vh;
+        position: absolute;
+        bottom: 3px;
+        
+        
+    }
+
+    div{
+        display: flex;
+
+    }   
+
+    
+
+
+    
+
+} 
+
